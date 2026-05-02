@@ -119,5 +119,5 @@ python app.py
 ## 👨‍💻 Author
 
 **Sushant Mane** | **Ankush Parulekar**  
-_Aspiring AI/ML Engineer | Data Science Enthusiast_  
+_AI Engineer_  
 📧 **sushantm1210@gmail.com**
